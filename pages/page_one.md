@@ -6,8 +6,8 @@ Furthermore, this collaborative ecosystem often reduces costs by eliminating lic
 relying on a dedicated community for ongoing improvements. 
 
 ## Sources
-[Tech 21 century: Pros and Cons of open source software](ttps://barrazacarlos.com/advantages-and-disadvantages-of-open-source-software/)
-[Carlo Barraza: Advantages and Disadvantages of Open Source Software](https://barrazacarlos.com/advantages-and-disadvantages-of-open-source-software/)
+[Tech 21 century: Pros and Cons of open source software](https://www.tech21century.com/pros-cons-of-open-source-software/)
+[Carlo Barraza: Advantages and Disadvantages of Open Source Software]
 
 
 ![OmekaPlatform](../assets/images/Omeka-Open-Source-Web-Publishing-Platform.png).
