@@ -6,4 +6,4 @@ While open source software provides incredible flexibility, it often relies heav
 [Tech 21 century: Pros and Cons of open source software]
 [Carlo Barraza: Advantages and Disadvantages of Open Source Software](https://barrazacarlos.com/advantages-and-disadvantages-of-open-source-software/)
 
-![collaboration.png](../assets/images/collaboration.png).
+![collaboration.png](./assets/images/collaboration.png).

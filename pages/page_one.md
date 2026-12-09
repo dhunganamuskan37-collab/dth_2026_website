@@ -10,4 +10,4 @@ relying on a dedicated community for ongoing improvements.
 [Carlo Barraza: Advantages and Disadvantages of Open Source Software]
 
 
-![OmekaPlatform](../assets/images/Omeka-Open-Source-Web-Publishing-Platform.png).
+![OmekaPlatform](./assets/images/Omeka-Open-Source-Web-Publishing-Platform.png).

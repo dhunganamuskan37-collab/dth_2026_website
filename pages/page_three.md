@@ -16,5 +16,5 @@ yes, because it is open source under the GPLv3 license and exports data in stand
 ## Sources
 [Omeka S GitHub Repository](https://github.com/omeka/omeka-s)
 [Omeka S Official Site](https://omeka.org/)
-![DigitizedHeritage](../assets/images/Digitized.png).
+![DigitizedHeritage](./assets/images/Digitized.png).
 
